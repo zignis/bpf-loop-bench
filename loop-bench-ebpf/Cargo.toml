@@ -1,0 +1,17 @@
+[package]
+name = "loop-bench-ebpf"
+version = "0.1.0"
+edition.workspace = true
+
+[dependencies]
+loop-bench-common = { path = "../loop-bench-common" }
+
+aya-ebpf = { workspace = true }
+aya-log-ebpf = { workspace = true }
+
+[build-dependencies]
+which = { workspace = true }
+
+[[bin]]
+name = "loop-bench"
+path = "src/main.rs"
